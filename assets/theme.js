@@ -1,1 +1,1 @@
-document.addEventListener('DOMContentLoaded',()=>{});
+document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('.mobile-toggle'),d=document.querySelector('.drawer');if(b)b.onclick=()=>d.classList.toggle('open');});
